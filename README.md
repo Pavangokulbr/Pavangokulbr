@@ -7,56 +7,6 @@ I joined TTG in 2022 as a software engineer and moved into team, project and dev
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pavangokul-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pavangokul/)
 [![GitHub](https://img.shields.io/badge/GitHub-Pavangokulbr-181717?style=flat&logo=github&logoColor=white)](https://github.com/Pavangokulbr)
 
-## Featured projects
-
-### [SAMS](https://github.com/Pavangokulbr/SAMS) · closed source
-
-Sports Academy Management System. Players, skill assessments, attendance, fees, a shop, staff timesheets and a no-password parent portal in one platform, for football, cricket, basketball and volleyball academies. Source and live links are not public.
-
-[<img src="https://raw.githubusercontent.com/Pavangokulbr/SAMS/main/docs/sams-preview.gif" width="640" alt="SAMS preview">](https://github.com/Pavangokulbr/SAMS)
-
-### [Paisa](https://github.com/Pavangokulbr/Paisa) · closed source
-
-A private money ledger for Android. It reads the bank alerts already on your phone and writes the ledger for you. No account, no server of its own, and nothing leaves the phone unless you back up to your own Google Drive.
-
-[<img src="https://raw.githubusercontent.com/Pavangokulbr/Paisa/main/docs/paisa-preview.gif" width="260" alt="Paisa preview">](https://github.com/Pavangokulbr/Paisa)
-
-### [Snapout](https://github.com/Pavangokulbr/Snapout) · closed source
-
-Counts the Reels and Shorts you watch, pauses you every few and blocks the apps you pick. A pause, not a wall: the decision goes back to you. Android, free with an optional Pro tier.
-
-[<img src="https://raw.githubusercontent.com/Pavangokulbr/Snapout/main/docs/snapout-preview.gif" width="260" alt="Snapout preview">](https://github.com/Pavangokulbr/Snapout)
-
-### [KEYPro](https://github.com/Pavangokulbr/keypro) · open source
-
-Keep real API keys out of your apps. Your apps hold a revocable fake key that looks like a real provider key. KEYPro checks it, swaps in the real key from a local encrypted vault, forwards the request and logs what happened. Revoke the fake key and that app loses access at once.
-
-- Rust core with an AES-256-GCM envelope-encrypted vault and an OS-keychain master key
-- Name-constrained local CA for TLS interception of provider hosts only
-- Tauri and React tray app for Windows
-- Providers: OpenAI, Anthropic, OpenRouter, Gemini
-- Status: alpha. [Architecture](https://github.com/Pavangokulbr/keypro/blob/main/ARCHITECTURE.md) and [security model](https://github.com/Pavangokulbr/keypro/blob/main/SECURITY.md) are in the repo.
-
-## MCA projects
-
-Two design-stage projects from my MCA, each with a PRD, a clickable mockup and a written project report. They are mockups and documentation, not shipped software. Both live in [Pavangokulbr/MCA](https://github.com/Pavangokulbr/MCA).
-
-**[TokenTrail](https://github.com/Pavangokulbr/MCA/tree/main/Project01-TokenTrail):** patients track a clinic queue token on their phone after a QR scan, so they wait nearby instead of in a crowd.
-
-<p>
-  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project01-TokenTrail/mockup/screens/P1-LiveStatus.png" width="19%" alt="TokenTrail live status">
-  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project01-TokenTrail/mockup/screens/P5-YourTurn.png" width="19%" alt="TokenTrail your turn">
-  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project01-TokenTrail/mockup/screens/S2-QueueDesk.png" width="40%" alt="TokenTrail queue desk">
-</p>
-
-**[MoodPulse Classroom](https://github.com/Pavangokulbr/MCA/tree/main/Project02-MoodPulse-Classroom):** students scan a fixed desk QR and tap one emoji. Faculty see an anonymous, time-mapped engagement pattern for each lecture.
-
-<p>
-  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project02-MoodPulse-Classroom/mockup/screens/M1-PickMood.png" width="19%" alt="MoodPulse pick a mood">
-  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project02-MoodPulse-Classroom/mockup/screens/F3-LectureDetail.png" width="40%" alt="MoodPulse lecture detail">
-  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project02-MoodPulse-Classroom/mockup/screens/A1-DeptOverview.png" width="40%" alt="MoodPulse department overview">
-</p>
-
 ## Tech stack
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat&logo=dotnet&logoColor=white)
@@ -80,6 +30,62 @@ Two design-stage projects from my MCA, each with a PRD, a clickable mockup and a
 - **Cloud and DevOps:** Azure, Azure DevOps, Docker, CI/CD, Proxmox
 - **AI:** LLM integrations, structured extraction, background AI processing, local models with Ollama and LM Studio, workflow automation with n8n
 - **Systems:** Rust, Tauri
+
+## Projects
+
+A few things I have built. Open source first, then closed-source products.
+
+### [KEYPro](https://github.com/Pavangokulbr/keypro) · open source
+
+Keep real API keys out of your apps. Your apps hold a revocable fake key that looks like a real provider key. KEYPro checks it, swaps in the real key from a local encrypted vault, forwards the request and logs what happened. Revoke the fake key and that app loses access at once.
+
+- Rust core with an AES-256-GCM envelope-encrypted vault and an OS-keychain master key
+- Name-constrained local CA for TLS interception of provider hosts only
+- Tauri and React tray app for Windows
+- Providers: OpenAI, Anthropic, OpenRouter, Gemini
+- Status: alpha. [Architecture](https://github.com/Pavangokulbr/keypro/blob/main/ARCHITECTURE.md) and [security model](https://github.com/Pavangokulbr/keypro/blob/main/SECURITY.md) are in the repo.
+
+### Closed-source products
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Pavangokulbr/SAMS">SAMS</a> · closed source</h4>
+      <p>Sports Academy Management System. Players, skill assessments, attendance, fees, a shop, staff timesheets and a no-password parent portal in one platform. Source and live links are not public.</p>
+      <a href="https://github.com/Pavangokulbr/SAMS"><img src="https://raw.githubusercontent.com/Pavangokulbr/SAMS/main/docs/sams-preview.gif" alt="SAMS preview"></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Pavangokulbr/Paisa">Paisa</a> · closed source</h4>
+      <p>A private money ledger for Android. It reads the bank alerts already on your phone and writes the ledger for you. No account, no server of its own.</p>
+      <a href="https://github.com/Pavangokulbr/Paisa"><img src="https://raw.githubusercontent.com/Pavangokulbr/Paisa/main/docs/paisa-preview.gif" alt="Paisa preview"></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/Pavangokulbr/Snapout">Snapout</a> · closed source</h4>
+      <p>Counts the Reels and Shorts you watch, pauses you every few and blocks the apps you pick. A pause, not a wall. Android, free with an optional Pro tier.</p>
+      <a href="https://github.com/Pavangokulbr/Snapout"><img src="https://raw.githubusercontent.com/Pavangokulbr/Snapout/main/docs/snapout-preview.gif" alt="Snapout preview"></a>
+    </td>
+  </tr>
+</table>
+
+### MCA projects
+
+Two design-stage projects from my MCA, each with a PRD, a clickable mockup and a written project report. They are mockups and documentation, not shipped software. Both live in [Pavangokulbr/MCA](https://github.com/Pavangokulbr/MCA).
+
+**[TokenTrail](https://github.com/Pavangokulbr/MCA/tree/main/Project01-TokenTrail):** patients track a clinic queue token on their phone after a QR scan, so they wait nearby instead of in a crowd.
+
+<p>
+  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project01-TokenTrail/mockup/screens/P1-LiveStatus.png" width="19%" alt="TokenTrail live status">
+  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project01-TokenTrail/mockup/screens/P5-YourTurn.png" width="19%" alt="TokenTrail your turn">
+  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project01-TokenTrail/mockup/screens/S2-QueueDesk.png" width="40%" alt="TokenTrail queue desk">
+</p>
+
+**[MoodPulse Classroom](https://github.com/Pavangokulbr/MCA/tree/main/Project02-MoodPulse-Classroom):** students scan a fixed desk QR and tap one emoji. Faculty see an anonymous, time-mapped engagement pattern for each lecture.
+
+<p>
+  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project02-MoodPulse-Classroom/mockup/screens/M1-PickMood.png" width="19%" alt="MoodPulse pick a mood">
+  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project02-MoodPulse-Classroom/mockup/screens/F3-LectureDetail.png" width="40%" alt="MoodPulse lecture detail">
+  <img src="https://raw.githubusercontent.com/Pavangokulbr/MCA/main/Project02-MoodPulse-Classroom/mockup/screens/A1-DeptOverview.png" width="40%" alt="MoodPulse department overview">
+</p>
 
 ## GitHub stats
 
