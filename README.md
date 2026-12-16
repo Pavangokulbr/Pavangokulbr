@@ -55,6 +55,18 @@ Let a coding agent work on a WordPress site without giving it a blind shell. Atl
 - 11 built-in skills, team instructions and a per-site design system give the agent senior-developer judgment
 - Status: 0.3, GPL-2.0-or-later. Needs WordPress 6.9+ and PHP 8.1+. Try it on staging first.
 
+**Built with Atlas.** Sites and mobile-optimised WordPress UIs, all editable by the site owner afterwards. Plug and play: upload the plugin, switch it on, connect your agent.
+
+<p>
+<img src="https://raw.githubusercontent.com/Pavangokulbr/Pavangokulbr/main/assets/atlas/kashmir-travel.png" alt="Travel site, built with Atlas" width="32%">
+<img src="https://raw.githubusercontent.com/Pavangokulbr/Pavangokulbr/main/assets/atlas/digital-art.png" alt="Digital art marketplace, built with Atlas" width="32%">
+<img src="https://raw.githubusercontent.com/Pavangokulbr/Pavangokulbr/main/assets/atlas/blue-streetwear.png" alt="Streetwear store, built with Atlas" width="32%">
+<img src="https://raw.githubusercontent.com/Pavangokulbr/Pavangokulbr/main/assets/atlas/aethera-ai.png" alt="AI landing page, built with Atlas" width="32%">
+<img src="https://raw.githubusercontent.com/Pavangokulbr/Pavangokulbr/main/assets/atlas/clothfits-mobile.png" alt="Mobile-optimised app UI, built with Atlas" width="32%">
+<img src="https://raw.githubusercontent.com/Pavangokulbr/Pavangokulbr/main/assets/atlas/fashion-mobile.png" alt="Mobile-optimised app UI, built with Atlas" width="32%">
+<img src="https://raw.githubusercontent.com/Pavangokulbr/Pavangokulbr/main/assets/atlas/runova-mobile.png" alt="Mobile-optimised app UI, built with Atlas" width="32%">
+</p>
+
 ### Closed-source products
 
 <table>
