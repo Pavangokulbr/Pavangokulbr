@@ -6,6 +6,8 @@ I joined TTG in 2022 as a software engineer and moved into team, project and dev
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pavangokul-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pavangokul/)
 [![GitHub](https://img.shields.io/badge/GitHub-Pavangokulbr-181717?style=flat&logo=github&logoColor=white)](https://github.com/Pavangokulbr)
+[![Website](https://img.shields.io/badge/Website-pavangokulbr.github.io-0B0B0B?style=flat&logo=astro&logoColor=white)](https://pavangokulbr.github.io/)
+[![Links](https://img.shields.io/badge/Links-linktr.ee%2Fpavangokul-43E660?style=flat&logo=linktree&logoColor=white)](https://linktr.ee/pavangokul)
 
 ## Tech stack
 
