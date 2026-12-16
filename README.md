@@ -47,7 +47,13 @@ Keep real API keys out of your apps. Your apps hold a revocable fake key that lo
 
 ### [Atlas](https://github.com/Pavangokulbr/atlas) · open source
 
-Senior WordPress manager for coding agents over MCP. Safe file, PHP and WP-CLI tools with backups and an audit log.
+Let a coding agent work on a WordPress site without giving it a blind shell. Atlas is a WordPress plugin that exposes one MCP endpoint. Claude Code, Cursor, Codex or any MCP client connects and can run PHP and WP-CLI, edit files, build pages and upload media. Every call is gated, checked, backed up and logged.
+
+- 27 tools in four groups: files, code, knowledge and site, plus Gutenberg and Divi content
+- Safety layers: off by default, domain lock, path jail, PHP syntax check first, backup before every write, audit log and a crash-safe sandbox
+- Administrators only, each with their own Application Password. No calls to outside servers
+- 11 built-in skills, team instructions and a per-site design system give the agent senior-developer judgment
+- Status: 0.3, GPL-2.0-or-later. Needs WordPress 6.9+ and PHP 8.1+. Try it on staging first.
 
 ### Closed-source products
 
