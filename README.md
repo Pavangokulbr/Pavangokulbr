@@ -45,6 +45,10 @@ Keep real API keys out of your apps. Your apps hold a revocable fake key that lo
 - Providers: OpenAI, Anthropic, OpenRouter, Gemini
 - Status: alpha. [Architecture](https://github.com/Pavangokulbr/keypro/blob/main/ARCHITECTURE.md) and [security model](https://github.com/Pavangokulbr/keypro/blob/main/SECURITY.md) are in the repo.
 
+### [Atlas](https://github.com/Pavangokulbr/atlas) · open source
+
+Senior WordPress manager for coding agents over MCP. Safe file, PHP and WP-CLI tools with backups and an audit log.
+
 ### Closed-source products
 
 <table>
